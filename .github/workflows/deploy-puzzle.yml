@@ -2,10 +2,10 @@ name: Deploy weekly puzzle
 
 on:
   schedule:
-    # Every 2 hours on Thu/Fri/Sat (UTC) -- the puzzle is emailed sometime
+    # Every 2 hours on Thu/Fri (UTC) -- the puzzle is emailed sometime
     # Thursday, and this is a loose window around that. Cheap no-op if
     # nothing's arrived yet or this week is already deployed.
-    - cron: "0 */2 * * 4,5,6"
+    - cron: "17 */2 * * 4,5"
   workflow_dispatch:
 
 permissions:
