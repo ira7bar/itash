@@ -1,4 +1,4 @@
-const CACHE_NAME = "tashbetz-shell-v64";
+const CACHE_NAME = "tashbetz-shell-v65";
 const SHELL_FILES = [
   ".",
   "index.html",
