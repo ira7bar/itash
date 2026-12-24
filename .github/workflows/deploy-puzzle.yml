@@ -97,3 +97,17 @@ jobs:
           python3 send_notification_email.py \
             "Tashbetz auto-deploy: deployed ${{ steps.fetch.outputs.target_date }}" \
             "This week's puzzle (${{ steps.fetch.outputs.target_date }}) was found and deployed successfully."
+
+      - name: Notify on workflow failure
+        # Covers any step above crashing outright (bad credentials, a parser
+        # exception, a rejected push, ...) -- those are a hard Python/git
+        # exit code, not a "found=false" outcome the earlier notify step
+        # already handles, so without this the run just fails silently.
+        if: failure()
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: |
+          python3 send_notification_email.py \
+            "Tashbetz auto-deploy: workflow failed" \
+            "This run hit an error and didn't finish. Check the log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
