@@ -534,4 +534,19 @@ if ("serviceWorker" in navigator) {
       console.warn("Service worker registration failed:", err);
     });
   });
+
+  // A new service worker can finish installing and take over (clients.claim())
+  // while this exact page is still open and already rendered -- most often
+  // right around a weekly deploy. That doesn't un-render whatever this load
+  // already painted, so a page that raced a mid-deploy shell update can be
+  // stuck showing a stale/inconsistent mix of old and new files. An ordinary
+  // browser tab survives that via a manual refresh; an iOS home-screen app
+  // has no such affordance at all (no address bar, no pull-to-refresh), so
+  // reload once, automatically, the moment control actually changes hands.
+  let reloadedForNewWorker = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (reloadedForNewWorker) return;
+    reloadedForNewWorker = true;
+    window.location.reload();
+  });
 }
