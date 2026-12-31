@@ -4,21 +4,17 @@
     "cols": 16,
     "source": "tashbetz.pdf",
     "page": 3,
-    "image": "puzzle_2026-12-25.png",
-    "imageWidth": 1999,
-    "imageHeight": 2611,
-    "originX": 209.4510040283203,
-    "originY": 299.3895263671875,
-    "cellWidth": 98.98575496673584,
+    "image": "puzzle_2027-01-01.png",
+    "imageWidth": 1914,
+    "imageHeight": 2526,
+    "originX": 164.80559921264648,
+    "originY": 254.74530029296875,
+    "cellWidth": 98.9857485294342,
     "cellHeight": 98.98585728236607
   },
   "grid": [
     [
       {
-        "type": "blocked",
-        "clue": "הכינור הגדול של השניים הסינים? למעשה..."
-      },
-      {
         "type": "blank",
         "startsDirections": [
           "vertical"
@@ -26,11 +22,15 @@
       },
       {
         "type": "blocked",
-        "clue": "חסר בשר | אלבום של חוה אלברשטיין",
+        "clue": "בעל כנף... | צבע ששמו נגזר מפרח",
         "clueParts": [
-          "חסר בשר",
-          "אלבום של חוה אלברשטיין"
+          "בעל כנף...",
+          "צבע ששמו נגזר מפרח"
         ]
+      },
+      {
+        "type": "blocked",
+        "clue": "אני לא רוצה לפגוע בך, אבל..."
       },
       {
         "type": "blank",
@@ -40,11 +40,7 @@
       },
       {
         "type": "blocked",
-        "clue": "\" טבעת האש \" מקיפה אותו"
-      },
-      {
-        "type": "blocked",
-        "clue": "חוסך תעלול בליל כל הקדושים"
+        "clue": "מדען שוודי עם יחידת מידה על שמו"
       },
       {
         "type": "blank",
@@ -54,25 +50,15 @@
       },
       {
         "type": "blocked",
-        "clue": "חנה, סנדרה ואף ג ' ונג און"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "המצליח מיוצאי טייק ד ' את | יאללה, די",
+        "clue": "קודש או מוות | דימוי הגון להגון",
         "clueParts": [
-          "המצליח מיוצאי טייק ד ' את",
-          "יאללה, די"
+          "קודש או מוות",
+          "דימוי הגון להגון"
         ]
       },
       {
         "type": "blocked",
-        "clue": "עם הדר בדרום־ מערב סודאן"
+        "clue": "הזה של הלמטה של המטבח"
       },
       {
         "type": "blank",
@@ -82,11 +68,29 @@
       },
       {
         "type": "blocked",
-        "clue": "למעשה | שריד לעבר מפואר",
+        "clue": "מיליון דולר _"
+      },
+      {
+        "type": "blocked",
+        "clue": "סכומי כסף שנרשמים בחשבון"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "שם מקוצר לרכב מוארך | ביקרו אותה, ולא אורחים",
         "clueParts": [
-          "למעשה",
-          "שריד לעבר מפואר"
+          "שם מקוצר לרכב מוארך",
+          "ביקרו אותה, ולא אורחים"
         ]
+      },
+      {
+        "type": "blocked",
+        "clue": "מכותבי ניקוי ראש וקרובים קרובים"
       },
       {
         "type": "blank",
@@ -96,297 +100,7 @@
       },
       {
         "type": "blocked",
-        "clue": "עיר סינית־ מונגולית | מפזמוניו: פנקס הקטן",
-        "clueParts": [
-          "עיר סינית־ מונגולית",
-          "מפזמוניו: פנקס הקטן"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "משחק המשוחק שניים נגד שניים"
-      }
-    ],
-    [
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "בקיצור, בקיצור | ניסה ניסה, אך נכשל...",
-        "clueParts": [
-          "בקיצור, בקיצור",
-          "ניסה ניסה, אך נכשל..."
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "מניה וביה – ובעברית? | זה לא שלו...",
-        "clueParts": [
-          "מניה וביה – ובעברית?",
-          "זה לא שלו..."
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "גיא סמוך להר הבית | אורוויל ווילבור",
-        "clueParts": [
-          "גיא סמוך להר הבית",
-          "אורוויל ווילבור"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "מעין נגד בצבא זר | ש ָלִיט ( לא ש ַל ִיט )",
-        "clueParts": [
-          "מעין נגד בצבא זר",
-          "ש ָלִיט ( לא ש ַל ִיט )"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blocked",
-        "clue": "הדל \" ן של נדל \" ן"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "ההפך של חום לוהט | שירות לאחר קנייה",
-        "clueParts": [
-          "ההפך של חום לוהט",
-          "שירות לאחר קנייה"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "מילה שגיזרונה אינו רע ל \"-\""
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "הוגה מדיני חשוב בן המאה ה־ 17"
+        "clue": "שיר מאת קונסטנטין סימונוב"
       }
     ],
     [
@@ -400,10 +114,10 @@
         ]
       },
       {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
       },
       {
         "type": "blank",
@@ -413,31 +127,10 @@
       },
       {
         "type": "blocked",
-        "clue": "משקה נפוץ באנגליה | גמלה לא מספקת?...",
-        "clueParts": [
-          "משקה נפוץ באנגליה",
-          "גמלה לא מספקת?..."
-        ]
+        "clue": "כקצה עיפרון, לפעמים"
       },
       {
         "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "הגדה, ולא של פסח | קרוון נודע",
-        "clueParts": [
-          "הגדה, ולא של פסח",
-          "קרוון נודע"
-        ]
       },
       {
         "type": "blank",
@@ -460,12 +153,33 @@
       {
         "type": "blank",
         "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
           "horizontal"
         ]
       },
       {
         "type": "blocked",
-        "clue": "מודדת ריכוז של מומס בדרך מסוימת"
+        "clue": "לרוב בגודל של,6 12 או 30"
       }
     ],
     [
@@ -486,16 +200,10 @@
       },
       {
         "type": "blocked",
-        "clue": "נפל קורבן לסחיטה... | אותו דבר: _ _",
+        "clue": "בנו השלישי של אברהם | שאינו מוכן: חצי _",
         "clueParts": [
-          "נפל קורבן לסחיטה...",
-          "אותו דבר: _ _"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
+          "בנו השלישי של אברהם",
+          "שאינו מוכן: חצי _"
         ]
       },
       {
@@ -503,15 +211,6 @@
       },
       {
         "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
       },
       {
         "type": "blank"
@@ -524,22 +223,29 @@
       },
       {
         "type": "blocked",
-        "clue": "הוגש נגדו כתב אישום | בירת קורסאו",
-        "clueParts": [
-          "הוגש נגדו כתב אישום",
-          "בירת קורסאו"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "אלבומה היחיד של להקת תמוז"
+        "clue": "ההוצאה לפועל לא פסחה עליו..."
       },
       {
         "type": "blank"
       },
       {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
         "type": "blocked",
-        "clue": "בניטו המקורי, לא בנט"
+        "clue": "כמעט בלתי נתפס..."
       }
     ],
     [
@@ -565,6 +271,12 @@
         "type": "blank"
       },
       {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
         "type": "blank",
         "startsDirections": [
           "horizontal"
@@ -572,10 +284,10 @@
       },
       {
         "type": "blocked",
-        "clue": "עיר שפירוש שמה \" כרי המרעה \" | בין זה ולך",
+        "clue": "שלב בייצור | לא עמד בציפיות",
         "clueParts": [
-          "עיר שפירוש שמה \" כרי המרעה \"",
-          "בין זה ולך"
+          "שלב בייצור",
+          "לא עמד בציפיות"
         ]
       },
       {
@@ -583,46 +295,6 @@
       },
       {
         "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blocked",
-        "clue": "עלון קיר של ההגנה"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blocked",
-        "clue": "אלברט איינשטיין הוא התגלמותו"
       },
       {
         "type": "blank"
@@ -638,132 +310,11 @@
       },
       {
         "type": "blocked",
-        "clue": "להקה מאופרת | הוציאי ישן מפני חדש!",
+        "clue": "פעמיים _ | הוא מיכה יוסף לבנזון",
         "clueParts": [
-          "להקה מאופרת",
-          "הוציאי ישן מפני חדש!"
+          "פעמיים _",
+          "הוא מיכה יוסף לבנזון"
         ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "אלא, ובסדר מילים הפוך: הגם ש - | רכב שטח",
-        "clueParts": [
-          "אלא, ובסדר מילים הפוך: הגם ש -",
-          "רכב שטח"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "רוטב צרפתי שפירוש שמו חלודה"
-      }
-    ],
-    [
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "עזבו, עברנו הלאה | כעור פניו של מתבגר",
-        "clueParts": [
-          "עזבו, עברנו הלאה",
-          "כעור פניו של מתבגר"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "דור ה,_ במשמעות התפצלות | יעשה חור",
-        "clueParts": [
-          "דור ה,_ במשמעות התפצלות",
-          "יעשה חור"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "מושב סמוך לאום אל־פחם"
       }
     ],
     [
@@ -787,11 +338,245 @@
       },
       {
         "type": "blocked",
-        "clue": "מבחינה כלשהי הוא מתפרנס... | חרטה",
+        "clue": "למסמך – תיקייה, ולדוקומנט? | הוכרח",
         "clueParts": [
-          "מבחינה כלשהי הוא מתפרנס...",
-          "חרטה"
+          "למסמך – תיקייה, ולדוקומנט?",
+          "הוכרח"
         ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "מכאן _ | מילת קישור לניגוד",
+        "clueParts": [
+          "מכאן _",
+          "מילת קישור לניגוד"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blocked",
+        "clue": "היום בשבוע שבו הוכרזה מדינת ישראל"
+      },
+      {
+        "type": "blocked",
+        "clue": "אנגרם של מחוט – שניתן לומר עליו מחוט"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "כמצופה... | ימעכו ברגליהם",
+        "clueParts": [
+          "כמצופה...",
+          "ימעכו ברגליהם"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "רגב, מוטי או גדעון"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "_ ברגל | מכיל פחות שומן מאשל",
+        "clueParts": [
+          "_ ברגל",
+          "מכיל פחות שומן מאשל"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "לשקר: לסובב ב _ | תחילית לציון חשמל",
+        "clueParts": [
+          "לשקר: לסובב ב _",
+          "תחילית לציון חשמל"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "מגניב לאללה! | עשה כפי שנתבקש",
+        "clueParts": [
+          "מגניב לאללה!",
+          "עשה כפי שנתבקש"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal",
+          "vertical"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "המשך חידת הפירמידה: וי אוי"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
       },
       {
         "type": "blank"
@@ -811,32 +596,18 @@
       },
       {
         "type": "blocked",
-        "clue": "מתכלה, כמוצר | מה זה צפוי...",
+        "clue": "הגבוה בהרי אקוודור | סוג אנטילופה",
         "clueParts": [
-          "מתכלה, כמוצר",
-          "מה זה צפוי..."
+          "הגבוה בהרי אקוודור",
+          "סוג אנטילופה"
         ]
       },
       {
         "type": "blank"
       },
       {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
+        "type": "blocked",
+        "clue": "מעביר, בעיקר סמכות"
       }
     ],
     [
@@ -857,42 +628,10 @@
       },
       {
         "type": "blocked",
-        "clue": "אומנות לחימה עם חרבות | תרגיל כוח",
+        "clue": "כ ' חולט ' אך במים קרים | קטגוריית משחקים",
         "clueParts": [
-          "אומנות לחימה עם חרבות",
-          "תרגיל כוח"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "בהגדרה זו נפלתם על השכל... | כפגום",
-        "clueParts": [
-          "בהגדרה זו נפלתם על השכל...",
-          "כפגום"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
+          "כ ' חולט ' אך במים קרים",
+          "קטגוריית משחקים"
         ]
       },
       {
@@ -912,7 +651,36 @@
       },
       {
         "type": "blocked",
-        "clue": "מלבד ( בהבחנה דקה מן חוץ מ ')-'"
+        "clue": "טינה | הקסטות שם עדיין באופנה...",
+        "clueParts": [
+          "טינה",
+          "הקסטות שם עדיין באופנה..."
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "מבצע פלישה ליפן שלא יצא לפועל"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
       }
     ],
     [
@@ -938,6 +706,9 @@
         "type": "blank"
       },
       {
+        "type": "blank"
+      },
+      {
         "type": "blank",
         "startsDirections": [
           "horizontal"
@@ -945,10 +716,10 @@
       },
       {
         "type": "blocked",
-        "clue": "כיף בחו \" ל… | לא תקני, אך עם לב זה מרגש...",
+        "clue": "ממתרגל ועד רקטור | זרם בפילוסופיה",
         "clueParts": [
-          "כיף בחו \" ל…",
-          "לא תקני, אך עם לב זה מרגש..."
+          "ממתרגל ועד רקטור",
+          "זרם בפילוסופיה"
         ]
       },
       {
@@ -956,83 +727,6 @@
         "startsDirections": [
           "vertical"
         ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "הקשה עליו... | לגלוג, מארמית",
-        "clueParts": [
-          "הקשה עליו...",
-          "לגלוג, מארמית"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "זן של מנגו | מה טוב ומה נעים?",
-        "clueParts": [
-          "זן של מנגו",
-          "מה טוב ומה נעים?"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blocked",
-        "clue": "ארץ השמש העולה עולה..."
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blocked",
-        "clue": "תקטוף אותה _ ואז תנוח תירדם בצל"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
       },
       {
         "type": "blank",
@@ -1054,18 +748,36 @@
         "startsDirections": [
           "horizontal"
         ]
+      },
+      {
+        "type": "blocked",
+        "clue": "מעטפת הגולם"
       }
     ],
     [
       {
         "type": "blocked",
-        "clue": "אופרה של גילברט וסאליבן"
+        "clue": "תחושת הסתייגות"
       },
       {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
+        "type": "blocked",
+        "clue": "המשותף לסרט, גאומטריה והמשטרה"
+      },
+      {
+        "type": "blocked",
+        "clue": "הרוקי מורקמי בעקבות הביטלס"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
       },
       {
         "type": "blank"
@@ -1087,23 +799,11 @@
       },
       {
         "type": "blocked",
-        "clue": "מפנה לצד | הגופה שבשטיח? לשם!",
+        "clue": "פוליטיקאי שפונה להמון | נתנה כתף",
         "clueParts": [
-          "מפנה לצד",
-          "הגופה שבשטיח? לשם!"
+          "פוליטיקאי שפונה להמון",
+          "נתנה כתף"
         ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
       },
       {
         "type": "blank"
@@ -1119,15 +819,11 @@
       },
       {
         "type": "blocked",
-        "clue": "עבד ספרותי מפורסם | מכו נה גם וו באִגרוף",
+        "clue": "ביר או בית | ניצלו את כישוריהם…",
         "clueParts": [
-          "עבד ספרותי מפורסם",
-          "מכו נה גם וו באִגרוף"
+          "ביר או בית",
+          "ניצלו את כישוריהם…"
         ]
-      },
-      {
-        "type": "blocked",
-        "clue": "פרס שבין זוכיו צבי נרקיס ויוני רכטר"
       }
     ],
     [
@@ -1138,26 +834,9 @@
         ]
       },
       {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
         "type": "blank",
         "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "נאה מאוד מאוד | אביהו של פלטיהו",
-        "clueParts": [
-          "נאה מאוד מאוד",
-          "אביהו של פלטיהו"
+          "vertical"
         ]
       },
       {
@@ -1173,12 +852,6 @@
         "type": "blank"
       },
       {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
         "type": "blank",
         "startsDirections": [
           "horizontal"
@@ -1186,11 +859,21 @@
       },
       {
         "type": "blocked",
-        "clue": "תואר למחלת לב | לא בא לו טוב...",
+        "clue": "חי מן החי | זמר שעשה קאמבק...",
         "clueParts": [
-          "תואר למחלת לב",
-          "לא בא לו טוב..."
+          "חי מן החי",
+          "זמר שעשה קאמבק..."
         ]
+      },
+      {
+        "type": "blocked",
+        "clue": "שמר שבת? דינו מוות!"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
       },
       {
         "type": "blank"
@@ -1198,8 +881,23 @@
       {
         "type": "blank",
         "startsDirections": [
+          "horizontal",
           "vertical"
         ]
+      },
+      {
+        "type": "blocked",
+        "clue": "זמן רב: _ ו _ ים | בעלי בשר...",
+        "clueParts": [
+          "זמן רב: _ ו _ ים",
+          "בעלי בשר..."
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
       },
       {
         "type": "blank",
@@ -1222,18 +920,6 @@
         "type": "blank"
       },
       {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
         "type": "blank",
         "startsDirections": [
           "horizontal"
@@ -1241,15 +927,29 @@
       },
       {
         "type": "blocked",
-        "clue": "משבר ה _ | מטעמי המקרא",
+        "clue": "פסטורלה | משגעים או משוגעים: לא _",
         "clueParts": [
-          "משבר ה _",
-          "מטעמי המקרא"
+          "פסטורלה",
+          "משגעים או משוגעים: לא _"
         ]
       },
       {
-        "type": "blocked",
-        "clue": "עץ שפירותיו צומחים גם ישר מהגזע"
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
       },
       {
         "type": "blank"
@@ -1274,154 +974,7 @@
       },
       {
         "type": "blocked",
-        "clue": "\" צמח הצוענים \" | מוכן ומזומן",
-        "clueParts": [
-          "\" צמח הצוענים \"",
-          "מוכן ומזומן"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blocked",
-        "clue": "לפעמים הלילה _ שירים"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "צמח מטפס נאה | וולט × שנייה",
-        "clueParts": [
-          "צמח מטפס נאה",
-          "וולט × שנייה"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "הקדש מוסלמי | בן 3",
-        "clueParts": [
-          "הקדש מוסלמי",
-          "בן 3"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      }
-    ],
-    [
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "מבריק, אבל לא גאוני"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "vertical"
-        ]
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank",
-        "startsDirections": [
-          "horizontal"
-        ]
-      },
-      {
-        "type": "blocked",
-        "clue": "חלקיק פיזיקלי ( או פפאיה למשל?)"
+        "clue": "ההשראה ללהיט של אריאל הורוביץ"
       }
     ],
     [
@@ -1432,9 +985,6 @@
         "type": "blank"
       },
       {
-        "type": "blank"
-      },
-      {
         "type": "blank",
         "startsDirections": [
           "horizontal"
@@ -1442,16 +992,7 @@
       },
       {
         "type": "blocked",
-        "clue": "תיאור מצב של ' נפל ', כיום במובן עייף מאוד"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
-      },
-      {
-        "type": "blank"
+        "clue": "אור:_ הבזקים"
       },
       {
         "type": "blank"
@@ -1459,15 +1000,8 @@
       {
         "type": "blank",
         "startsDirections": [
-          "horizontal"
+          "vertical"
         ]
-      },
-      {
-        "type": "blocked",
-        "clue": "נכנסו לפרדס או אבות נזיקין"
-      },
-      {
-        "type": "blank"
       },
       {
         "type": "blank"
@@ -1483,7 +1017,334 @@
       },
       {
         "type": "blocked",
-        "clue": "מדד לאי־שוויון שמנציח את שם הוגהו"
+        "clue": "מונח בתורת ההסתברות | מוסד רפואי, בקיצור",
+        "clueParts": [
+          "מונח בתורת ההסתברות",
+          "מוסד רפואי, בקיצור"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "נוזל בגוף | שמתייחס לכיתות ז ' עד י \" ב",
+        "clueParts": [
+          "נוזל בגוף",
+          "שמתייחס לכיתות ז ' עד י \" ב"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "תושבת מקיגאלי, למשל"
+      },
+      {
+        "type": "blocked",
+        "clue": "נגד אזרחים – פשע מלחמה"
+      }
+    ],
+    [
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "פרץ כמעיין | שדרות ח \" ן – על שמו",
+        "clueParts": [
+          "פרץ כמעיין",
+          "שדרות ח \" ן – על שמו"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal",
+          "vertical"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "ביונסה וג ' יי־זי, לדוגמה | הלז",
+        "clueParts": [
+          "ביונסה וג ' יי־זי, לדוגמה",
+          "הלז"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blocked",
+        "clue": "כך בטוח לא ניתן ללכת על בטוח"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "ישי מפורסם | למדו דבר מתוך דבר",
+        "clueParts": [
+          "ישי מפורסם",
+          "למדו דבר מתוך דבר"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "תואר לחייל ולחץ"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal",
+          "vertical"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "ואולי לא _ הדברים..."
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "אפילו זה פלינדרום... | יגיה – ולא טקסט",
+        "clueParts": [
+          "אפילו זה פלינדרום...",
+          "יגיה – ולא טקסט"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blocked",
+        "clue": "סופר בעל שמות העט בר יוחאי ויוסף חבר"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "רק בריאות! | ובפלגים נפלה _",
+        "clueParts": [
+          "רק בריאות!",
+          "ובפלגים נפלה _"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "הוא ער ( גם כשהוא ישן )"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "תנועה בפונטיקה | שים חיבה לנתנאל",
+        "clueParts": [
+          "תנועה בפונטיקה",
+          "שים חיבה לנתנאל"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "נהיו סתומים..."
       }
     ],
     [
@@ -1497,6 +1358,34 @@
         "type": "blank"
       },
       {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "הקשר בין צריך ורוצה"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "vertical"
+        ]
+      },
+      {
         "type": "blank"
       },
       {
@@ -1516,10 +1405,28 @@
       },
       {
         "type": "blocked",
-        "clue": "מכונית סופרמיני די נפוצה בישראל"
+        "clue": "תמונתו הזדקנה בעוד הוא נשאר צעיר"
+      }
+    ],
+    [
+      {
+        "type": "blank"
       },
       {
         "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "סיפור קצר של צ ' כוב"
       },
       {
         "type": "blank"
@@ -1541,7 +1448,91 @@
       },
       {
         "type": "blocked",
-        "clue": "לסוגיו השונים"
+        "clue": "עוד תהיי מוכנה..."
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "בין דורי למקלף | החי \" ת של גח \" ט",
+        "clueParts": [
+          "בין דורי למקלף",
+          "החי \" ת של גח \" ט"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "התחיל תקופת צינון..."
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
+      },
+      {
+        "type": "blocked",
+        "clue": "כקולינן או קוהינור"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank"
+      },
+      {
+        "type": "blank",
+        "startsDirections": [
+          "horizontal"
+        ]
       }
     ]
   ],
@@ -1567,7 +1558,7 @@
           0
         ]
       ],
-      "clue": "בקיצור, בקיצור",
+      "clue": "כקצה עיפרון, לפעמים",
       "clueCell": [
         1,
         4
@@ -1579,10 +1570,6 @@
       "cells": [
         [
           1,
-          15
-        ],
-        [
-          1,
           14
         ],
         [
@@ -1622,25 +1609,16 @@
           5
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "לרוב בגודל של,6 12 או 30",
+      "clueCell": [
+        1,
+        15
+      ]
     },
     {
       "id": "h-2-0",
       "direction": "horizontal",
       "cells": [
-        [
-          2,
-          6
-        ],
-        [
-          2,
-          5
-        ],
-        [
-          2,
-          4
-        ],
         [
           2,
           3
@@ -1658,14 +1636,41 @@
           0
         ]
       ],
-      "clue": "מניה וביה – ובעברית?",
+      "clue": "בנו השלישי של אברהם",
       "clueCell": [
         2,
-        7
+        4
       ]
     },
     {
-      "id": "h-2-8",
+      "id": "h-2-5",
+      "direction": "horizontal",
+      "cells": [
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "clue": "ההוצאה לפועל לא פסחה עליו...",
+      "clueCell": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "h-2-10",
       "direction": "horizontal",
       "cells": [
         [
@@ -1687,17 +1692,9 @@
         [
           2,
           10
-        ],
-        [
-          2,
-          9
-        ],
-        [
-          2,
-          8
         ]
       ],
-      "clue": "גיא סמוך להר הבית | אורוויל ווילבור",
+      "clue": "כמעט בלתי נתפס...",
       "clueCell": [
         2,
         15
@@ -1709,6 +1706,18 @@
       "cells": [
         [
           3,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
           5
         ],
         [
@@ -1732,20 +1741,16 @@
           0
         ]
       ],
-      "clue": "מעין נגד בצבא זר",
+      "clue": "שלב בייצור",
       "clueCell": [
         3,
-        6
+        9
       ]
     },
     {
-      "id": "h-3-7",
+      "id": "h-3-10",
       "direction": "horizontal",
       "cells": [
-        [
-          3,
-          15
-        ],
         [
           3,
           14
@@ -1765,27 +1770,53 @@
         [
           3,
           10
-        ],
-        [
-          3,
-          9
-        ],
-        [
-          3,
-          8
-        ],
-        [
-          3,
-          7
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "פעמיים _ | הוא מיכה יוסף לבנזון",
+      "clueCell": [
+        3,
+        15
+      ]
     },
     {
-      "id": "h-4-2",
+      "id": "h-4-0",
       "direction": "horizontal",
       "cells": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "clue": "למסמך – תיקייה, ולדוקומנט?",
+      "clueCell": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "h-4-6",
+      "direction": "horizontal",
+      "cells": [
+        [
+          4,
+          10
+        ],
         [
           4,
           9
@@ -1801,28 +1832,12 @@
         [
           4,
           6
-        ],
-        [
-          4,
-          5
-        ],
-        [
-          4,
-          4
-        ],
-        [
-          4,
-          3
-        ],
-        [
-          4,
-          2
         ]
       ],
-      "clue": "ההפך של חום לוהט",
+      "clue": "מכאן _",
       "clueCell": [
         4,
-        10
+        11
       ]
     },
     {
@@ -1831,6 +1846,10 @@
       "cells": [
         [
           4,
+          15
+        ],
+        [
+          4,
           14
         ],
         [
@@ -1842,16 +1861,21 @@
           12
         ]
       ],
-      "clue": "הוגה מדיני חשוב בן המאה ה־ 17",
-      "clueCell": [
-        4,
-        15
-      ]
+      "clue": null,
+      "clueCell": null
     },
     {
-      "id": "h-5-0",
+      "id": "h-5-2",
       "direction": "horizontal",
       "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          5
+        ],
         [
           5,
           4
@@ -1863,47 +1887,16 @@
         [
           5,
           2
-        ],
-        [
-          5,
-          1
-        ],
-        [
-          5,
-          0
         ]
       ],
-      "clue": "משקה נפוץ באנגליה",
+      "clue": "כמצופה...",
       "clueCell": [
         5,
-        5
+        7
       ]
     },
     {
-      "id": "h-5-6",
-      "direction": "horizontal",
-      "cells": [
-        [
-          5,
-          8
-        ],
-        [
-          5,
-          7
-        ],
-        [
-          5,
-          6
-        ]
-      ],
-      "clue": "הגדה, ולא של פסח",
-      "clueCell": [
-        5,
-        9
-      ]
-    },
-    {
-      "id": "h-5-10",
+      "id": "h-5-9",
       "direction": "horizontal",
       "cells": [
         [
@@ -1925,9 +1918,13 @@
         [
           5,
           10
+        ],
+        [
+          5,
+          9
         ]
       ],
-      "clue": "מודדת ריכוז של מומס בדרך מסוימת",
+      "clue": "_ ברגל | מכיל פחות שומן מאשל",
       "clueCell": [
         5,
         15
@@ -1939,10 +1936,6 @@
       "cells": [
         [
           6,
-          3
-        ],
-        [
-          6,
           2
         ],
         [
@@ -1954,14 +1947,14 @@
           0
         ]
       ],
-      "clue": "נפל קורבן לסחיטה...",
+      "clue": "לשקר: לסובב ב _",
       "clueCell": [
         6,
-        4
+        3
       ]
     },
     {
-      "id": "h-6-5",
+      "id": "h-6-4",
       "direction": "horizontal",
       "cells": [
         [
@@ -1991,13 +1984,37 @@
         [
           6,
           5
+        ],
+        [
+          6,
+          4
         ]
       ],
-      "clue": "הוגש נגדו כתב אישום",
+      "clue": "מגניב לאללה!",
       "clueCell": [
         6,
         12
       ]
+    },
+    {
+      "id": "h-6-13",
+      "direction": "horizontal",
+      "cells": [
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          13
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
     },
     {
       "id": "h-7-0",
@@ -2005,18 +2022,6 @@
       "cells": [
         [
           7,
-          6
-        ],
-        [
-          7,
-          5
-        ],
-        [
-          7,
-          4
-        ],
-        [
-          7,
           3
         ],
         [
@@ -2032,28 +2037,16 @@
           0
         ]
       ],
-      "clue": "עיר שפירוש שמה \" כרי המרעה \"",
+      "clue": "המשך חידת הפירמידה: וי אוי",
       "clueCell": [
         7,
-        7
+        4
       ]
     },
     {
-      "id": "h-7-8",
+      "id": "h-7-5",
       "direction": "horizontal",
       "cells": [
-        [
-          7,
-          15
-        ],
-        [
-          7,
-          14
-        ],
-        [
-          7,
-          13
-        ],
         [
           7,
           12
@@ -2073,46 +2066,57 @@
         [
           7,
           8
-        ]
-      ],
-      "clue": null,
-      "clueCell": null
-    },
-    {
-      "id": "h-8-3",
-      "direction": "horizontal",
-      "cells": [
+        ],
         [
-          8,
+          7,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
           5
-        ],
-        [
-          8,
-          4
-        ],
-        [
-          8,
-          3
         ]
       ],
-      "clue": "להקה מאופרת",
+      "clue": "הגבוה בהרי אקוודור",
       "clueCell": [
-        8,
-        6
+        7,
+        13
       ]
     },
     {
-      "id": "h-8-7",
+      "id": "h-8-0",
       "direction": "horizontal",
       "cells": [
         [
           8,
-          10
+          3
         ],
         [
           8,
-          9
+          2
         ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "clue": "כ ' חולט ' אך במים קרים",
+      "clueCell": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": "h-8-5",
+      "direction": "horizontal",
+      "cells": [
         [
           8,
           8
@@ -2120,18 +2124,30 @@
         [
           8,
           7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          5
         ]
       ],
-      "clue": "אלא, ובסדר מילים הפוך: הגם ש -",
+      "clue": "טינה",
       "clueCell": [
         8,
-        11
+        9
       ]
     },
     {
-      "id": "h-8-12",
+      "id": "h-8-11",
       "direction": "horizontal",
       "cells": [
+        [
+          8,
+          15
+        ],
         [
           8,
           14
@@ -2143,13 +2159,14 @@
         [
           8,
           12
+        ],
+        [
+          8,
+          11
         ]
       ],
-      "clue": "רוטב צרפתי שפירוש שמו חלודה",
-      "clueCell": [
-        8,
-        15
-      ]
+      "clue": null,
+      "clueCell": null
     },
     {
       "id": "h-9-0",
@@ -2157,10 +2174,6 @@
       "cells": [
         [
           9,
-          8
-        ],
-        [
-          9,
           7
         ],
         [
@@ -2192,16 +2205,20 @@
           0
         ]
       ],
-      "clue": "עזבו, עברנו הלאה",
+      "clue": "ממתרגל ועד רקטור",
       "clueCell": [
         9,
-        9
+        8
       ]
     },
     {
-      "id": "h-9-10",
+      "id": "h-9-9",
       "direction": "horizontal",
       "cells": [
+        [
+          9,
+          14
+        ],
         [
           9,
           13
@@ -2217,49 +2234,26 @@
         [
           9,
           10
+        ],
+        [
+          9,
+          9
         ]
       ],
-      "clue": "דור ה,_ במשמעות התפצלות",
+      "clue": "מעטפת הגולם",
       "clueCell": [
         9,
-        14
+        15
       ]
     },
     {
-      "id": "h-10-0",
+      "id": "h-10-3",
       "direction": "horizontal",
       "cells": [
         [
           10,
-          4
+          10
         ],
-        [
-          10,
-          3
-        ],
-        [
-          10,
-          2
-        ],
-        [
-          10,
-          1
-        ],
-        [
-          10,
-          0
-        ]
-      ],
-      "clue": "מבחינה כלשהי הוא מתפרנס...",
-      "clueCell": [
-        10,
-        5
-      ]
-    },
-    {
-      "id": "h-10-6",
-      "direction": "horizontal",
-      "cells": [
         [
           10,
           9
@@ -2275,22 +2269,30 @@
         [
           10,
           6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          3
         ]
       ],
-      "clue": "מתכלה, כמוצר",
+      "clue": "פוליטיקאי שפונה להמון",
       "clueCell": [
         10,
-        10
+        11
       ]
     },
     {
-      "id": "h-10-11",
+      "id": "h-10-12",
       "direction": "horizontal",
       "cells": [
-        [
-          10,
-          15
-        ],
         [
           10,
           14
@@ -2302,14 +2304,13 @@
         [
           10,
           12
-        ],
-        [
-          10,
-          11
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "ביר או בית | ניצלו את כישוריהם…",
+      "clueCell": [
+        10,
+        15
+      ]
     },
     {
       "id": "h-11-0",
@@ -2317,6 +2318,14 @@
       "cells": [
         [
           11,
+          5
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
           3
         ],
         [
@@ -2332,51 +2341,16 @@
           0
         ]
       ],
-      "clue": "אומנות לחימה עם חרבות",
+      "clue": "חי מן החי",
       "clueCell": [
         11,
-        4
+        6
       ]
     },
     {
-      "id": "h-11-5",
+      "id": "h-11-8",
       "direction": "horizontal",
       "cells": [
-        [
-          11,
-          7
-        ],
-        [
-          11,
-          6
-        ],
-        [
-          11,
-          5
-        ]
-      ],
-      "clue": "בהגדרה זו נפלתם על השכל...",
-      "clueCell": [
-        11,
-        8
-      ]
-    },
-    {
-      "id": "h-11-9",
-      "direction": "horizontal",
-      "cells": [
-        [
-          11,
-          14
-        ],
-        [
-          11,
-          13
-        ],
-        [
-          11,
-          12
-        ],
         [
           11,
           11
@@ -2388,26 +2362,42 @@
         [
           11,
           9
+        ],
+        [
+          11,
+          8
         ]
       ],
-      "clue": "מלבד ( בהבחנה דקה מן חוץ מ ')-'",
+      "clue": "זמן רב: _ ו _ ים",
       "clueCell": [
         11,
-        15
+        12
       ]
+    },
+    {
+      "id": "h-11-13",
+      "direction": "horizontal",
+      "cells": [
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
     },
     {
       "id": "h-12-0",
       "direction": "horizontal",
       "cells": [
-        [
-          12,
-          6
-        ],
-        [
-          12,
-          5
-        ],
         [
           12,
           4
@@ -2429,37 +2419,14 @@
           0
         ]
       ],
-      "clue": "כיף בחו \" ל…",
+      "clue": "פסטורלה",
       "clueCell": [
         12,
-        7
+        5
       ]
     },
     {
-      "id": "h-12-8",
-      "direction": "horizontal",
-      "cells": [
-        [
-          12,
-          10
-        ],
-        [
-          12,
-          9
-        ],
-        [
-          12,
-          8
-        ]
-      ],
-      "clue": "הקשה עליו...",
-      "clueCell": [
-        12,
-        11
-      ]
-    },
-    {
-      "id": "h-12-12",
+      "id": "h-12-6",
       "direction": "horizontal",
       "cells": [
         [
@@ -2473,12 +2440,59 @@
         [
           12,
           12
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          6
         ]
       ],
-      "clue": "זן של מנגו | מה טוב ומה נעים?",
+      "clue": "ההשראה ללהיט של אריאל הורוביץ",
       "clueCell": [
         12,
         15
+      ]
+    },
+    {
+      "id": "h-13-0",
+      "direction": "horizontal",
+      "cells": [
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "clue": "אור:_ הבזקים",
+      "clueCell": [
+        13,
+        3
       ]
     },
     {
@@ -2487,34 +2501,6 @@
       "cells": [
         [
           13,
-          15
-        ],
-        [
-          13,
-          14
-        ],
-        [
-          13,
-          13
-        ],
-        [
-          13,
-          12
-        ],
-        [
-          13,
-          11
-        ],
-        [
-          13,
-          10
-        ],
-        [
-          13,
-          9
-        ],
-        [
-          13,
           8
         ],
         [
@@ -2534,25 +2520,39 @@
           4
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "מונח בתורת ההסתברות",
+      "clueCell": [
+        13,
+        9
+      ]
     },
     {
-      "id": "h-14-1",
+      "id": "h-13-10",
       "direction": "horizontal",
       "cells": [
         [
-          14,
-          5
+          13,
+          12
         ],
         [
-          14,
-          4
+          13,
+          11
         ],
         [
-          14,
-          3
-        ],
+          13,
+          10
+        ]
+      ],
+      "clue": "נוזל בגוף",
+      "clueCell": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "h-14-0",
+      "direction": "horizontal",
+      "cells": [
         [
           14,
           2
@@ -2560,275 +2560,287 @@
         [
           14,
           1
+        ],
+        [
+          14,
+          0
         ]
       ],
-      "clue": "מפנה לצד",
+      "clue": "פרץ כמעיין",
       "clueCell": [
         14,
+        3
+      ]
+    },
+    {
+      "id": "h-14-4",
+      "direction": "horizontal",
+      "cells": [
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "clue": "ביונסה וג ' יי־זי, לדוגמה",
+      "clueCell": [
+        14,
+        10
+      ]
+    },
+    {
+      "id": "h-14-11",
+      "direction": "horizontal",
+      "cells": [
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          14,
+          11
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
+    },
+    {
+      "id": "h-15-2",
+      "direction": "horizontal",
+      "cells": [
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "clue": "ישי מפורסם",
+      "clueCell": [
+        15,
         6
       ]
     },
     {
-      "id": "h-14-7",
+      "id": "h-15-8",
       "direction": "horizontal",
       "cells": [
         [
-          14,
-          13
-        ],
-        [
-          14,
-          12
-        ],
-        [
-          14,
-          11
-        ],
-        [
-          14,
+          15,
           10
         ],
         [
-          14,
+          15,
           9
         ],
         [
-          14,
+          15,
           8
-        ],
-        [
-          14,
-          7
         ]
       ],
-      "clue": "עבד ספרותי מפורסם",
-      "clueCell": [
-        14,
-        14
-      ]
-    },
-    {
-      "id": "h-15-0",
-      "direction": "horizontal",
-      "cells": [
-        [
-          15,
-          4
-        ],
-        [
-          15,
-          3
-        ],
-        [
-          15,
-          2
-        ],
-        [
-          15,
-          1
-        ],
-        [
-          15,
-          0
-        ]
-      ],
-      "clue": "נאה מאוד מאוד",
+      "clue": "ואולי לא _ הדברים...",
       "clueCell": [
         15,
-        5
-      ]
-    },
-    {
-      "id": "h-15-6",
-      "direction": "horizontal",
-      "cells": [
-        [
-          15,
-          11
-        ],
-        [
-          15,
-          10
-        ],
-        [
-          15,
-          9
-        ],
-        [
-          15,
-          8
-        ],
-        [
-          15,
-          7
-        ],
-        [
-          15,
-          6
-        ]
-      ],
-      "clue": "תואר למחלת לב",
-      "clueCell": [
-        15,
-        12
-      ]
-    },
-    {
-      "id": "h-15-13",
-      "direction": "horizontal",
-      "cells": [
-        [
-          15,
-          15
-        ],
-        [
-          15,
-          14
-        ],
-        [
-          15,
-          13
-        ]
-      ],
-      "clue": null,
-      "clueCell": null
-    },
-    {
-      "id": "h-16-0",
-      "direction": "horizontal",
-      "cells": [
-        [
-          16,
-          7
-        ],
-        [
-          16,
-          6
-        ],
-        [
-          16,
-          5
-        ],
-        [
-          16,
-          4
-        ],
-        [
-          16,
-          3
-        ],
-        [
-          16,
-          2
-        ],
-        [
-          16,
-          1
-        ],
-        [
-          16,
-          0
-        ]
-      ],
-      "clue": "משבר ה _",
-      "clueCell": [
-        16,
-        8
-      ]
-    },
-    {
-      "id": "h-16-10",
-      "direction": "horizontal",
-      "cells": [
-        [
-          16,
-          14
-        ],
-        [
-          16,
-          13
-        ],
-        [
-          16,
-          12
-        ],
-        [
-          16,
-          11
-        ],
-        [
-          16,
-          10
-        ]
-      ],
-      "clue": "\" צמח הצוענים \" | מוכן ומזומן",
-      "clueCell": [
-        16,
-        15
-      ]
-    },
-    {
-      "id": "h-17-2",
-      "direction": "horizontal",
-      "cells": [
-        [
-          17,
-          6
-        ],
-        [
-          17,
-          5
-        ],
-        [
-          17,
-          4
-        ],
-        [
-          17,
-          3
-        ],
-        [
-          17,
-          2
-        ]
-      ],
-      "clue": "צמח מטפס נאה",
-      "clueCell": [
-        17,
-        7
-      ]
-    },
-    {
-      "id": "h-17-8",
-      "direction": "horizontal",
-      "cells": [
-        [
-          17,
-          10
-        ],
-        [
-          17,
-          9
-        ],
-        [
-          17,
-          8
-        ]
-      ],
-      "clue": "הקדש מוסלמי",
-      "clueCell": [
-        17,
         11
       ]
     },
     {
-      "id": "h-17-12",
+      "id": "h-15-12",
+      "direction": "horizontal",
+      "cells": [
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          12
+        ]
+      ],
+      "clue": "אפילו זה פלינדרום... | יגיה – ולא טקסט",
+      "clueCell": [
+        15,
+        15
+      ]
+    },
+    {
+      "id": "h-16-1",
+      "direction": "horizontal",
+      "cells": [
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          1
+        ]
+      ],
+      "clue": "רק בריאות!",
+      "clueCell": [
+        16,
+        11
+      ]
+    },
+    {
+      "id": "h-16-12",
+      "direction": "horizontal",
+      "cells": [
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          12
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
+    },
+    {
+      "id": "h-17-0",
       "direction": "horizontal",
       "cells": [
         [
           17,
-          15
+          3
         ],
+        [
+          17,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          17,
+          0
+        ]
+      ],
+      "clue": "הוא ער ( גם כשהוא ישן )",
+      "clueCell": [
+        17,
+        4
+      ]
+    },
+    {
+      "id": "h-17-5",
+      "direction": "horizontal",
+      "cells": [
+        [
+          17,
+          8
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          5
+        ]
+      ],
+      "clue": "תנועה בפונטיקה",
+      "clueCell": [
+        17,
+        9
+      ]
+    },
+    {
+      "id": "h-17-10",
+      "direction": "horizontal",
+      "cells": [
         [
           17,
           14
@@ -2840,10 +2852,21 @@
         [
           17,
           12
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          10
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "נהיו סתומים...",
+      "clueCell": [
+        17,
+        15
+      ]
     },
     {
       "id": "h-18-0",
@@ -2866,7 +2889,7 @@
           0
         ]
       ],
-      "clue": "מבריק, אבל לא גאוני",
+      "clue": "הקשר בין צריך ורוצה",
       "clueCell": [
         18,
         4
@@ -2917,7 +2940,7 @@
           5
         ]
       ],
-      "clue": "חלקיק פיזיקלי ( או פפאיה למשל?)",
+      "clue": "תמונתו הזדקנה בעוד הוא נשאר צעיר",
       "clueCell": [
         18,
         15
@@ -2944,7 +2967,7 @@
           0
         ]
       ],
-      "clue": "תיאור מצב של ' נפל ', כיום במובן עייף מאוד",
+      "clue": "סיפור קצר של צ ' כוב",
       "clueCell": [
         19,
         4
@@ -2975,7 +2998,7 @@
           5
         ]
       ],
-      "clue": "נכנסו לפרדס או אבות נזיקין",
+      "clue": "עוד תהיי מוכנה...",
       "clueCell": [
         19,
         10
@@ -3002,7 +3025,7 @@
           11
         ]
       ],
-      "clue": "מדד לאי־שוויון שמנציח את שם הוגהו",
+      "clue": "בין דורי למקלף | החי \" ת של גח \" ט",
       "clueCell": [
         19,
         15
@@ -3012,22 +3035,6 @@
       "id": "h-20-0",
       "direction": "horizontal",
       "cells": [
-        [
-          20,
-          7
-        ],
-        [
-          20,
-          6
-        ],
-        [
-          20,
-          5
-        ],
-        [
-          20,
-          4
-        ],
         [
           20,
           3
@@ -3045,16 +3052,51 @@
           0
         ]
       ],
-      "clue": "מכונית סופרמיני די נפוצה בישראל",
+      "clue": "התחיל תקופת צינון...",
       "clueCell": [
         20,
-        8
+        4
       ]
     },
     {
-      "id": "h-20-9",
+      "id": "h-20-5",
       "direction": "horizontal",
       "cells": [
+        [
+          20,
+          9
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          20,
+          5
+        ]
+      ],
+      "clue": "כקולינן או קוהינור",
+      "clueCell": [
+        20,
+        10
+      ]
+    },
+    {
+      "id": "h-20-11",
+      "direction": "horizontal",
+      "cells": [
+        [
+          20,
+          15
+        ],
         [
           20,
           14
@@ -3070,26 +3112,19 @@
         [
           20,
           11
-        ],
-        [
-          20,
-          10
-        ],
-        [
-          20,
-          9
         ]
       ],
-      "clue": "לסוגיו השונים",
-      "clueCell": [
-        20,
-        15
-      ]
+      "clue": null,
+      "clueCell": null
     },
     {
-      "id": "v-1-0",
+      "id": "v-0-0",
       "direction": "vertical",
       "cells": [
+        [
+          0,
+          0
+        ],
         [
           1,
           0
@@ -3105,11 +3140,15 @@
         [
           4,
           0
-        ],
-        [
-          5,
-          0
-        ],
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
+    },
+    {
+      "id": "v-6-0",
+      "direction": "vertical",
+      "cells": [
         [
           6,
           0
@@ -3117,26 +3156,26 @@
         [
           7,
           0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
         ]
       ],
-      "clue": "הכינור הגדול של השניים הסינים? למעשה...",
+      "clue": "היום בשבוע שבו הוכרזה מדינת ישראל",
       "clueCell": [
-        0,
+        5,
         0
       ]
     },
     {
-      "id": "v-9-0",
+      "id": "v-11-0",
       "direction": "vertical",
       "cells": [
-        [
-          9,
-          0
-        ],
-        [
-          10,
-          0
-        ],
         [
           11,
           0
@@ -3148,26 +3187,26 @@
         [
           13,
           0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          15,
+          0
         ]
       ],
-      "clue": "עלון קיר של ההגנה",
+      "clue": "תחושת הסתייגות",
       "clueCell": [
-        8,
+        10,
         0
       ]
     },
     {
-      "id": "v-15-0",
+      "id": "v-17-0",
       "direction": "vertical",
       "cells": [
-        [
-          15,
-          0
-        ],
-        [
-          16,
-          0
-        ],
         [
           17,
           0
@@ -3185,20 +3224,16 @@
           0
         ]
       ],
-      "clue": "אופרה של גילברט וסאליבן",
+      "clue": "סופר בעל שמות העט בר יוחאי ויוסף חבר",
       "clueCell": [
-        14,
+        16,
         0
       ]
     },
     {
-      "id": "v-0-1",
+      "id": "v-1-1",
       "direction": "vertical",
       "cells": [
-        [
-          0,
-          1
-        ],
         [
           1,
           1
@@ -3210,19 +3245,22 @@
         [
           3,
           1
+        ],
+        [
+          4,
+          1
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "בעל כנף... | צבע ששמו נגזר מפרח",
+      "clueCell": [
+        0,
+        1
+      ]
     },
     {
-      "id": "v-5-1",
+      "id": "v-6-1",
       "direction": "vertical",
       "cells": [
-        [
-          5,
-          1
-        ],
         [
           6,
           1
@@ -3238,11 +3276,18 @@
         [
           9,
           1
-        ],
-        [
-          10,
-          1
-        ],
+        ]
+      ],
+      "clue": "אנגרם של מחוט – שניתן לומר עליו מחוט",
+      "clueCell": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "v-11-1",
+      "direction": "vertical",
+      "cells": [
         [
           11,
           1
@@ -3250,41 +3295,34 @@
         [
           12,
           1
-        ]
-      ],
-      "clue": "הדל \" ן של נדל \" ן",
-      "clueCell": [
-        4,
-        1
-      ]
-    },
-    {
-      "id": "v-14-1",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          13,
+          1
+        ],
         [
           14,
           1
-        ],
-        [
-          15,
-          1
-        ],
-        [
-          16,
-          1
         ]
       ],
-      "clue": "ארץ השמש העולה עולה...",
+      "clue": "המשותף לסרט, גאומטריה והמשטרה",
       "clueCell": [
-        13,
+        10,
         1
       ]
     },
     {
-      "id": "v-18-1",
+      "id": "v-16-1",
       "direction": "vertical",
       "cells": [
+        [
+          16,
+          1
+        ],
+        [
+          17,
+          1
+        ],
         [
           18,
           1
@@ -3298,9 +3336,9 @@
           1
         ]
       ],
-      "clue": "לפעמים הלילה _ שירים",
+      "clue": "כך בטוח לא ניתן ללכת על בטוח",
       "clueCell": [
-        17,
+        15,
         1
       ]
     },
@@ -3335,26 +3373,26 @@
         [
           7,
           2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
         ]
       ],
-      "clue": "חסר בשר | אלבום של חוה אלברשטיין",
+      "clue": "אני לא רוצה לפגוע בך, אבל...",
       "clueCell": [
         0,
         2
       ]
     },
     {
-      "id": "v-9-2",
+      "id": "v-11-2",
       "direction": "vertical",
       "cells": [
-        [
-          9,
-          2
-        ],
-        [
-          10,
-          2
-        ],
         [
           11,
           2
@@ -3396,9 +3434,9 @@
           2
         ]
       ],
-      "clue": "אלברט איינשטיין הוא התגלמותו",
+      "clue": "הרוקי מורקמי בעקבות הביטלס",
       "clueCell": [
-        8,
+        10,
         2
       ]
     },
@@ -3429,11 +3467,15 @@
         [
           5,
           3
-        ],
-        [
-          6,
-          3
-        ],
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
+    },
+    {
+      "id": "v-7-3",
+      "direction": "vertical",
+      "cells": [
         [
           7,
           3
@@ -3459,56 +3501,51 @@
           3
         ]
       ],
-      "clue": null,
-      "clueCell": null
-    },
-    {
-      "id": "v-14-3",
-      "direction": "vertical",
-      "cells": [
-        [
-          14,
-          3
-        ],
-        [
-          15,
-          3
-        ],
-        [
-          16,
-          3
-        ],
-        [
-          17,
-          3
-        ],
-        [
-          18,
-          3
-        ],
-        [
-          19,
-          3
-        ],
-        [
-          20,
-          3
-        ]
-      ],
-      "clue": "תקטוף אותה _ ואז תנוח תירדם בצל",
+      "clue": "תחילית לציון חשמל",
       "clueCell": [
-        13,
+        6,
         3
       ]
     },
     {
-      "id": "v-2-4",
+      "id": "v-15-3",
       "direction": "vertical",
       "cells": [
         [
-          2,
-          4
+          15,
+          3
         ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ]
+      ],
+      "clue": "שדרות ח \" ן – על שמו",
+      "clueCell": [
+        14,
+        3
+      ]
+    },
+    {
+      "id": "v-3-4",
+      "direction": "vertical",
+      "cells": [
         [
           3,
           4
@@ -3520,26 +3557,22 @@
         [
           5,
           4
+        ],
+        [
+          6,
+          4
         ]
       ],
-      "clue": "ניסה ניסה, אך נכשל...",
+      "clue": "שאינו מוכן: חצי _",
       "clueCell": [
-        1,
+        2,
         4
       ]
     },
     {
-      "id": "v-7-4",
+      "id": "v-9-4",
       "direction": "vertical",
       "cells": [
-        [
-          7,
-          4
-        ],
-        [
-          8,
-          4
-        ],
         [
           9,
           4
@@ -3547,18 +3580,11 @@
         [
           10,
           4
-        ]
-      ],
-      "clue": "אותו דבר: _ _",
-      "clueCell": [
-        6,
-        4
-      ]
-    },
-    {
-      "id": "v-12-4",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          11,
+          4
+        ],
         [
           12,
           4
@@ -3578,22 +3604,22 @@
         [
           16,
           4
-        ],
-        [
-          17,
-          4
         ]
       ],
-      "clue": "תרגיל כוח",
+      "clue": "קטגוריית משחקים",
       "clueCell": [
-        11,
+        8,
         4
       ]
     },
     {
-      "id": "v-1-5",
+      "id": "v-0-5",
       "direction": "vertical",
       "cells": [
+        [
+          0,
+          5
+        ],
         [
           1,
           5
@@ -3605,127 +3631,109 @@
         [
           3,
           5
-        ],
-        [
-          4,
-          5
-        ]
-      ],
-      "clue": "חוסך תעלול בליל כל הקדושים",
-      "clueCell": [
-        0,
-        5
-      ]
-    },
-    {
-      "id": "v-6-5",
-      "direction": "vertical",
-      "cells": [
-        [
-          6,
-          5
-        ],
-        [
-          7,
-          5
-        ],
-        [
-          8,
-          5
-        ],
-        [
-          9,
-          5
-        ]
-      ],
-      "clue": "גמלה לא מספקת?...",
-      "clueCell": [
-        5,
-        5
-      ]
-    },
-    {
-      "id": "v-11-5",
-      "direction": "vertical",
-      "cells": [
-        [
-          11,
-          5
-        ],
-        [
-          12,
-          5
-        ],
-        [
-          13,
-          5
-        ],
-        [
-          14,
-          5
-        ]
-      ],
-      "clue": "חרטה",
-      "clueCell": [
-        10,
-        5
-      ]
-    },
-    {
-      "id": "v-16-5",
-      "direction": "vertical",
-      "cells": [
-        [
-          16,
-          5
-        ],
-        [
-          17,
-          5
-        ],
-        [
-          18,
-          5
-        ],
-        [
-          19,
-          5
-        ],
-        [
-          20,
-          5
-        ]
-      ],
-      "clue": "אביהו של פלטיהו",
-      "clueCell": [
-        15,
-        5
-      ]
-    },
-    {
-      "id": "v-0-6",
-      "direction": "vertical",
-      "cells": [
-        [
-          0,
-          6
-        ],
-        [
-          1,
-          6
-        ],
-        [
-          2,
-          6
         ]
       ],
       "clue": null,
       "clueCell": null
     },
     {
-      "id": "v-4-6",
+      "id": "v-5-5",
       "direction": "vertical",
       "cells": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "clue": "הוכרח",
+      "clueCell": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "v-13-5",
+      "direction": "vertical",
+      "cells": [
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          20,
+          5
+        ]
+      ],
+      "clue": "משגעים או משוגעים: לא _",
+      "clueCell": [
+        12,
+        5
+      ]
+    },
+    {
+      "id": "v-1-6",
+      "direction": "vertical",
+      "cells": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
         [
           4,
           6
@@ -3741,18 +3749,11 @@
         [
           7,
           6
-        ]
-      ],
-      "clue": "ש ָלִיט ( לא ש ַל ִיט )",
-      "clueCell": [
-        3,
-        6
-      ]
-    },
-    {
-      "id": "v-9-6",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          8,
+          6
+        ],
         [
           9,
           6
@@ -3760,11 +3761,18 @@
         [
           10,
           6
-        ],
-        [
-          11,
-          6
-        ],
+        ]
+      ],
+      "clue": "קודש או מוות | דימוי הגון להגון",
+      "clueCell": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "v-12-6",
+      "direction": "vertical",
+      "cells": [
         [
           12,
           6
@@ -3772,22 +3780,22 @@
         [
           13,
           6
+        ],
+        [
+          14,
+          6
         ]
       ],
-      "clue": "הוציאי ישן מפני חדש!",
+      "clue": "זמר שעשה קאמבק...",
       "clueCell": [
-        8,
+        11,
         6
       ]
     },
     {
-      "id": "v-15-6",
+      "id": "v-16-6",
       "direction": "vertical",
       "cells": [
-        [
-          15,
-          6
-        ],
         [
           16,
           6
@@ -3809,16 +3817,24 @@
           6
         ]
       ],
-      "clue": "הגופה שבשטיח? לשם!",
+      "clue": "למדו דבר מתוך דבר",
       "clueCell": [
-        14,
+        15,
         6
       ]
     },
     {
-      "id": "v-3-7",
+      "id": "v-1-7",
       "direction": "vertical",
       "cells": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
         [
           3,
           7
@@ -3826,26 +3842,26 @@
         [
           4,
           7
-        ],
-        [
-          5,
-          7
-        ],
-        [
-          6,
-          7
         ]
       ],
-      "clue": "זה לא שלו...",
+      "clue": "הזה של הלמטה של המטבח",
       "clueCell": [
-        2,
+        0,
         7
       ]
     },
     {
-      "id": "v-8-7",
+      "id": "v-6-7",
       "direction": "vertical",
       "cells": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
         [
           8,
           7
@@ -3857,22 +3873,22 @@
         [
           10,
           7
-        ],
-        [
-          11,
-          7
         ]
       ],
-      "clue": "בין זה ולך",
+      "clue": "ימעכו ברגליהם",
       "clueCell": [
-        7,
+        5,
         7
       ]
     },
     {
-      "id": "v-13-7",
+      "id": "v-12-7",
       "direction": "vertical",
       "cells": [
+        [
+          12,
+          7
+        ],
         [
           13,
           7
@@ -3880,26 +3896,26 @@
         [
           14,
           7
-        ],
-        [
-          15,
-          7
-        ],
-        [
-          16,
-          7
         ]
       ],
-      "clue": "לא תקני, אך עם לב זה מרגש...",
+      "clue": "שמר שבת? דינו מוות!",
       "clueCell": [
-        12,
+        11,
         7
       ]
     },
     {
-      "id": "v-18-7",
+      "id": "v-16-7",
       "direction": "vertical",
       "cells": [
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          7
+        ],
         [
           18,
           7
@@ -3913,9 +3929,9 @@
           7
         ]
       ],
-      "clue": "וולט × שנייה",
+      "clue": "תואר לחייל ולחץ",
       "clueCell": [
-        17,
+        15,
         7
       ]
     },
@@ -3942,11 +3958,15 @@
         [
           4,
           8
-        ],
-        [
-          5,
-          8
-        ],
+        ]
+      ],
+      "clue": null,
+      "clueCell": null
+    },
+    {
+      "id": "v-6-8",
+      "direction": "vertical",
+      "cells": [
         [
           6,
           8
@@ -3958,23 +3978,26 @@
         [
           8,
           8
-        ],
-        [
-          9,
-          8
-        ],
+        ]
+      ],
+      "clue": "רגב, מוטי או גדעון",
+      "clueCell": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "v-10-8",
+      "direction": "vertical",
+      "cells": [
         [
           10,
           8
-        ]
-      ],
-      "clue": null,
-      "clueCell": null
-    },
-    {
-      "id": "v-12-8",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          11,
+          8
+        ],
         [
           12,
           8
@@ -3990,18 +4013,11 @@
         [
           15,
           8
-        ]
-      ],
-      "clue": "כפגום",
-      "clueCell": [
-        11,
-        8
-      ]
-    },
-    {
-      "id": "v-17-8",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          16,
+          8
+        ],
         [
           17,
           8
@@ -4013,45 +4029,30 @@
         [
           19,
           8
+        ],
+        [
+          20,
+          8
         ]
       ],
-      "clue": "מטעמי המקרא",
+      "clue": "זרם בפילוסופיה",
       "clueCell": [
-        16,
+        9,
         8
       ]
     },
     {
-      "id": "v-1-9",
+      "id": "v-4-9",
       "direction": "vertical",
       "cells": [
-        [
-          1,
-          9
-        ],
-        [
-          2,
-          9
-        ],
-        [
-          3,
-          9
-        ],
         [
           4,
           9
-        ]
-      ],
-      "clue": "המצליח מיוצאי טייק ד ' את | יאללה, די",
-      "clueCell": [
-        0,
-        9
-      ]
-    },
-    {
-      "id": "v-6-9",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          5,
+          9
+        ],
         [
           6,
           9
@@ -4059,22 +4060,22 @@
         [
           7,
           9
-        ],
-        [
-          8,
-          9
         ]
       ],
-      "clue": "קרוון נודע",
+      "clue": "לא עמד בציפיות",
       "clueCell": [
-        5,
+        3,
         9
       ]
     },
     {
-      "id": "v-10-9",
+      "id": "v-9-9",
       "direction": "vertical",
       "cells": [
+        [
+          9,
+          9
+        ],
         [
           10,
           9
@@ -4086,11 +4087,18 @@
         [
           12,
           9
-        ],
-        [
-          13,
-          9
-        ],
+        ]
+      ],
+      "clue": "הקסטות שם עדיין באופנה...",
+      "clueCell": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "v-14-9",
+      "direction": "vertical",
+      "cells": [
         [
           14,
           9
@@ -4098,22 +4106,22 @@
         [
           15,
           9
+        ],
+        [
+          16,
+          9
         ]
       ],
-      "clue": "כעור פניו של מתבגר",
+      "clue": "מוסד רפואי, בקיצור",
       "clueCell": [
-        9,
+        13,
         9
       ]
     },
     {
-      "id": "v-17-9",
+      "id": "v-18-9",
       "direction": "vertical",
       "cells": [
-        [
-          17,
-          9
-        ],
         [
           18,
           9
@@ -4127,9 +4135,9 @@
           9
         ]
       ],
-      "clue": "עץ שפירותיו צומחים גם ישר מהגזע",
+      "clue": "שים חיבה לנתנאל",
       "clueCell": [
-        16,
+        17,
         9
       ]
     },
@@ -4148,18 +4156,11 @@
         [
           3,
           10
-        ]
-      ],
-      "clue": "עם הדר בדרום־ מערב סודאן",
-      "clueCell": [
-        0,
-        10
-      ]
-    },
-    {
-      "id": "v-5-10",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          4,
+          10
+        ],
         [
           5,
           10
@@ -4171,26 +4172,26 @@
         [
           7,
           10
-        ],
-        [
-          8,
-          10
-        ],
-        [
-          9,
-          10
         ]
       ],
-      "clue": "שירות לאחר קנייה",
+      "clue": "סכומי כסף שנרשמים בחשבון",
       "clueCell": [
-        4,
+        0,
         10
       ]
     },
     {
-      "id": "v-11-10",
+      "id": "v-9-10",
       "direction": "vertical",
       "cells": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
         [
           11,
           10
@@ -4202,11 +4203,18 @@
         [
           13,
           10
-        ],
-        [
-          14,
-          10
-        ],
+        ]
+      ],
+      "clue": "מבצע פלישה ליפן שלא יצא לפועל",
+      "clueCell": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "v-15-10",
+      "direction": "vertical",
+      "cells": [
         [
           15,
           10
@@ -4224,9 +4232,9 @@
           10
         ]
       ],
-      "clue": "מה זה צפוי...",
+      "clue": "הלז",
       "clueCell": [
-        10,
+        14,
         10
       ]
     },
@@ -4269,41 +4277,34 @@
         [
           7,
           11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
         ]
       ],
-      "clue": "מילה שגיזרונה אינו רע ל \"-\"",
+      "clue": "מילת קישור לניגוד",
       "clueCell": [
         4,
         11
       ]
     },
     {
-      "id": "v-9-11",
+      "id": "v-11-11",
       "direction": "vertical",
       "cells": [
-        [
-          9,
-          11
-        ],
-        [
-          10,
-          11
-        ],
         [
           11,
           11
-        ]
-      ],
-      "clue": "רכב שטח",
-      "clueCell": [
-        8,
-        11
-      ]
-    },
-    {
-      "id": "v-13-11",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          12,
+          11
+        ],
         [
           13,
           11
@@ -4311,26 +4312,22 @@
         [
           14,
           11
-        ],
-        [
-          15,
-          11
-        ],
-        [
-          16,
-          11
         ]
       ],
-      "clue": "לגלוג, מארמית",
+      "clue": "נתנה כתף",
       "clueCell": [
-        12,
+        10,
         11
       ]
     },
     {
-      "id": "v-18-11",
+      "id": "v-17-11",
       "direction": "vertical",
       "cells": [
+        [
+          17,
+          11
+        ],
         [
           18,
           11
@@ -4344,9 +4341,9 @@
           11
         ]
       ],
-      "clue": "בן 3",
+      "clue": "ובפלגים נפלה _",
       "clueCell": [
-        17,
+        16,
         11
       ]
     },
@@ -4375,7 +4372,7 @@
           12
         ]
       ],
-      "clue": "למעשה | שריד לעבר מפואר",
+      "clue": "שם מקוצר לרכב מוארך | ביקרו אותה, ולא אורחים",
       "clueCell": [
         0,
         12
@@ -4400,11 +4397,18 @@
         [
           10,
           12
-        ],
-        [
-          11,
-          12
-        ],
+        ]
+      ],
+      "clue": "עשה כפי שנתבקש",
+      "clueCell": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "v-12-12",
+      "direction": "vertical",
+      "cells": [
         [
           12,
           12
@@ -4416,18 +4420,11 @@
         [
           14,
           12
-        ]
-      ],
-      "clue": "בירת קורסאו",
-      "clueCell": [
-        6,
-        12
-      ]
-    },
-    {
-      "id": "v-16-12",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          15,
+          12
+        ],
         [
           16,
           12
@@ -4449,20 +4446,16 @@
           12
         ]
       ],
-      "clue": "לא בא לו טוב...",
+      "clue": "בעלי בשר...",
       "clueCell": [
-        15,
+        11,
         12
       ]
     },
     {
-      "id": "v-0-13",
+      "id": "v-1-13",
       "direction": "vertical",
       "cells": [
-        [
-          0,
-          13
-        ],
         [
           1,
           13
@@ -4482,19 +4475,22 @@
         [
           5,
           13
+        ],
+        [
+          6,
+          13
         ]
       ],
-      "clue": null,
-      "clueCell": null
+      "clue": "מכותבי ניקוי ראש וקרובים קרובים",
+      "clueCell": [
+        0,
+        13
+      ]
     },
     {
-      "id": "v-7-13",
+      "id": "v-8-13",
       "direction": "vertical",
       "cells": [
-        [
-          7,
-          13
-        ],
         [
           8,
           13
@@ -4514,11 +4510,18 @@
         [
           12,
           13
-        ],
-        [
-          13,
-          13
-        ],
+        ]
+      ],
+      "clue": "סוג אנטילופה",
+      "clueCell": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "v-14-13",
+      "direction": "vertical",
+      "cells": [
         [
           14,
           13
@@ -4548,16 +4551,20 @@
           13
         ]
       ],
-      "clue": "אלבומה היחיד של להקת תמוז",
+      "clue": "שמתייחס לכיתות ז ' עד י \" ב",
       "clueCell": [
-        6,
+        13,
         13
       ]
     },
     {
-      "id": "v-1-14",
+      "id": "v-0-14",
       "direction": "vertical",
       "cells": [
+        [
+          0,
+          14
+        ],
         [
           1,
           14
@@ -4589,18 +4596,11 @@
         [
           8,
           14
-        ]
-      ],
-      "clue": "עיר סינית־ מונגולית | מפזמוניו: פנקס הקטן",
-      "clueCell": [
-        0,
-        14
-      ]
-    },
-    {
-      "id": "v-10-14",
-      "direction": "vertical",
-      "cells": [
+        ],
+        [
+          9,
+          14
+        ],
         [
           10,
           14
@@ -4612,22 +4612,19 @@
         [
           12,
           14
-        ],
-        [
-          13,
-          14
         ]
       ],
-      "clue": "יעשה חור",
-      "clueCell": [
-        9,
-        14
-      ]
+      "clue": null,
+      "clueCell": null
     },
     {
-      "id": "v-15-14",
+      "id": "v-14-14",
       "direction": "vertical",
       "cells": [
+        [
+          14,
+          14
+        ],
         [
           15,
           14
@@ -4653,9 +4650,9 @@
           14
         ]
       ],
-      "clue": "מכו נה גם וו באִגרוף",
+      "clue": "תושבת מקיגאלי, למשל",
       "clueCell": [
-        14,
+        13,
         14
       ]
     }
@@ -4663,19 +4660,19 @@
   "warnings": {
     "runs_without_clue": 13,
     "run_ids_without_clue": [
-      "h-1-5",
-      "h-3-7",
-      "h-7-8",
-      "h-10-11",
-      "h-13-4",
-      "h-15-13",
-      "h-17-12",
-      "v-0-1",
+      "h-4-12",
+      "h-6-13",
+      "h-8-11",
+      "h-11-13",
+      "h-14-11",
+      "h-16-12",
+      "h-20-11",
+      "v-0-0",
       "v-0-3",
-      "v-0-6",
+      "v-0-5",
       "v-0-8",
       "v-0-11",
-      "v-0-13"
+      "v-0-14"
     ]
   }
 }
